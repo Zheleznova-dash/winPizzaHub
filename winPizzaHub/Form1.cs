@@ -26,5 +26,10 @@ namespace winPizzaHub
         {
 
         }
+
+        private void label6_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
